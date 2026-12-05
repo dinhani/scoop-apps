@@ -1,12 +1,12 @@
 {
-    "version": "1195-f036d77",
+    "version": "1199-6f3aac6",
     "description": "Diffusion model inference in pure C/C++ (CUDA 12 version). Needs CUDA 12 runtime DLLs on PATH (cuda12.9).",
     "homepage": "https://github.com/leejet/stable-diffusion.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1195-f036d77/sd-master-f036d77-bin-win-cuda12-x64.zip",
-            "hash": "3a30181439cd144d99e59fe4cfe9ea818634a0da5a3427291bbb8763c5774993"
+            "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1199-6f3aac6/sd-master-6f3aac6-bin-win-cuda12-x64.zip",
+            "hash": "a90bcee62d686bc1c00863085ad007b638fe9ec2d2dd666e1ef2dcedfbac22fb"
         }
     },
     "bin": [
