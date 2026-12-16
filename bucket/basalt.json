@@ -1,15 +1,15 @@
 {
-    "version": "0.7.3",
+    "version": "0.8.0",
     "description": "Local inference engine for NVIDIA Blackwell GPUs (sm_120) with an OpenAI- and Anthropic-compatible API. Needs CUDA 13 runtime DLLs on PATH (llama.cpp-cu13-dll) and uv.",
     "homepage": "https://github.com/jesdga95/basalt",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jesdga95/basalt/releases/download/v0.7.3/basalt-v0.7.3-windows-x64.zip",
-            "hash": "7da2e73c36262bec8d7d320eea5ac13eb8257989ff031332bd4975535ab11fbb"
+            "url": "https://github.com/jesdga95/basalt/releases/download/v0.8.0/basalt-v0.8.0-windows-x64.zip",
+            "hash": "2fdcc6b2a0644152b075539fbabb11671398afb20a45163283024eed8b5a26bd"
         }
     },
-    "extract_dir": "basalt-v0.7.3-windows-x64",
+    "extract_dir": "basalt-v0.8.0-windows-x64",
     "post_install": [
         "uv venv \"$dir\\.venv\" --no-project --python 3.12 --quiet",
         "uv pip install --quiet --python \"$dir\\.venv\\Scripts\\python.exe\" -r \"$dir\\requirements.txt\""
